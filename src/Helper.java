@@ -40,7 +40,7 @@ public class Helper {
     }
 
     public static boolean esPrimeraLetraVocal(String palabra) {
-        char primeraLetra = palabra.trim().charAt(0);
+        char primeraLetra = palabra.toLowerCase().trim().charAt(0);
         return(primeraLetra == 'a' || primeraLetra == 'e' || primeraLetra == 'i' || primeraLetra == 'o' || primeraLetra == 'u');
     }
 }
